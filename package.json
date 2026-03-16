@@ -1,0 +1,8 @@
+{
+  "name": "ankit-portfolio",
+  "private": true,
+  "version": "1.0.0",
+  "description": "A cyberpunk black/purple portfolio with lightning particles, neon UI, and smooth animations.",
+  "type": "module"
+}
+
