@@ -97,7 +97,7 @@ export const portfolioData = {
     phone: "+91 9438500333",
     github: "https://github.com/ankitraj131105-dot",
     linkedin: "https://www.linkedin.com/in/ankit-raj-677a03377",
-    portfolio: "https://personal-portfolio-eight-kappa-73.vercel.app",
+    portfolio: "https://portfolio-two-sooty-42.vercel.app/",
   },
   footer: {
     note: "Built with HTML/CSS/JS • Neon cyberpunk theme • Deployed on Vercel",

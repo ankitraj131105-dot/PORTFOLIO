@@ -69,7 +69,6 @@ export function mountContact(target, data) {
             <a class="link" href="${portfolio}" target="${portfolio !== "#" ? "_blank" : "_self"}" rel="noreferrer">Portfolio</a>
             <a class="link" href="${email ? `mailto:${encodeURIComponent(email)}` : "#"}">Email</a>
           </div>
-          <div style="margin-top:16px;" class="pill">Tip: Update links in <span class="mono">src/data/portfolioData.js</span></div>
         </div>
       </div>
     </div>
